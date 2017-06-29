@@ -1,4 +1,4 @@
-#Use Cases
+# Use Cases
 
 * two user play against each other 
 * the user plays against a remote opponent instantly
