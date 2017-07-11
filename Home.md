@@ -10,3 +10,11 @@
 * the user exports games found in standard format
 * the user enters an exercise
 * the user solves exercises
+
+# Reference
+
+* [Kotlin](https://kotlinlang.org/docs/reference/)
+* [Swing](https://docs.oracle.com/javase/tutorial/uiswing/)
+* [ReactiveX](http://reactivex.io/)
+* [Dagger](https://google.github.io/dagger/users-guide)
+* [Gradle](https://docs.gradle.org/4.0.1/userguide/userguide.html)
