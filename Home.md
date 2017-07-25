@@ -15,6 +15,8 @@
 
 * [Kotlin](https://kotlinlang.org/docs/reference/)
 * [Swing](https://docs.oracle.com/javase/tutorial/uiswing/)
+* [Retrofit](http://square.github.io/retrofit/)
 * [ReactiveX](http://reactivex.io/)
 * [Dagger](https://google.github.io/dagger/users-guide)
+* [Spring Boot](https://spring.io/guides)
 * [Gradle](https://docs.gradle.org/4.0.1/userguide/userguide.html)
